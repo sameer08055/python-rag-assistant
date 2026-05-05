@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Environment variables — NEVER push this
+.env
+.env.local
+.env.production
+
+# FAISS vectorstore — too large for github
+faiss_index/
+*.faiss
+*.pkl
+
+# Logs
+*.log
+audit.log
+logs/
+
+# OS files
+.DS_Store
+.DS_Store?
+Thumbs.db
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Temporary files
+tmp/
+temp/
+*.tmp

@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-huggingface
+langchain-groq
+langchain-text-splitters
+faiss-cpu
+streamlit
+beautifulsoup4
+sentence-transformers
